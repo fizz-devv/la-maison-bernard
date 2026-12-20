@@ -51,7 +51,10 @@ export default function MentionsLegalesPage() {
             </a>
             <br />
             E-mail :{" "}
-            <a href={BAKERY.emailHref} className="break-all underline">
+            <a
+              href={BAKERY.emailHref}
+              className="block break-words text-[12.5px] underline sm:inline sm:text-sm"
+            >
               {BAKERY.email}
             </a>
           </p>
