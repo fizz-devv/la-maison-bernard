@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-display: var(--font-cormorant), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-manrope), ui-sans-serif, system-ui, -apple-system, sans-serif;
+
+  --color-porcelain: #F8F6F1;
+  --color-chalk: #FFFFFF;
+  --color-oatmeal: #EFE9DF;
+  --color-wheat: #E5D9C8;
+  --color-espresso: #1F1815;
+  --color-cocoa: #342823;
+  --color-muted: #5F5249;
+  --color-copper: #9A4E27;
+  --color-copper-dark: #7D3D1D;
+  --color-copper-soft: #F3E5DB;
+  --color-laurel: #2C4238;
+  --color-laurel-soft: #E5ECE8;
+  --color-rule: #E2D9CC;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #F8F6F1;
+    color: #1F1815;
+  }
+
+  body {
+    background-color: #F8F6F1;
+    color: #1F1815;
+    font-family: var(--font-manrope), ui-sans-serif, system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-cormorant), Georgia, "Times New Roman", serif;
+    letter-spacing: -0.015em;
+  }
+
+  a:focus-visible,
+  button:focus-visible {
+    outline: 2px solid #9A4E27;
+    outline-offset: 2px;
+  }
+}
+
+.atelier-card {
+  background-color: #FFFFFF;
+  border: 1px solid #E2D9CC;
+}
+
+.atelier-band {
+  background-color: #EFE9DF;
+  border-top: 1px solid #E2D9CC;
+  border-bottom: 1px solid #E2D9CC;
+}
+
+.hairline-rule {
+  height: 1px;
+  background-color: #E2D9CC;
+}
